@@ -18,11 +18,11 @@
 
 
 ## MAIN VERSIONS+RELEASE
-%global version_signal_cli	0.14.10
+%global version_signal_cli	0.14.11
 
 # EL8: since 0.12.0 bundled libsignal_jni.so requires GLIBC_2.33 while has only 2.28 -> build from https://media.projektzentrisch.de/temp/signal-cli/tests/ is required
 # See also https://github.com/AsamK/signal-cli/blob/master/libsignal-version
-%global version_libsignal	0.106.1
+%global version_libsignal	0.108.8
 
 # required major JAVA version
 %if (0%{?fedora} >= 42) || (0%{?rhel} >= 9)
@@ -296,6 +296,10 @@ systemctl condrestart %{pname}.service
 
 
 %changelog
+* Mon Dec 07 2026 Peter Bieringer <pb@bieringer.de> - 0.14.11-1
+- New upstream version 0.14.11
+- EL8: update libsignal_jni.so to 0.108.8
+
 * Sun Nov 08 2026 Peter Bieringer <pb@bieringer.de> - 0.14.10-1
 - New upstream version 0.14.10
 - EL8: update libsignal_jni.so to 0.106.1
